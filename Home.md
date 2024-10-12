@@ -15,7 +15,7 @@ Mahina HUD is built with the following key objectives in mind:
    Offering tools to assist users in learning new languages through live subtitling, translation, and grammar analysis.
 
 - **Innovative Use of Augmented Reality**:  
-Leveraging the full potential of **visionOS**, with future plans to include support for **AOSP-compatible hardware (Android, Linux distributions, etc.)**, in order to push the boundaries of AR experiences.
+Leveraging the full potential of **visionOS** in the form of a heads-up display (HUD), with future plans to include support for **AOSP-compatible hardware (Android, Linux distributions, etc.)** to push the boundaries of AR experiences.
 
 - **Offline Capabilities**:  
    Exploring **onboard STT models** to ensure the fastest inference times for STT subtitling.
