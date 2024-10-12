@@ -32,9 +32,9 @@ Our team is also exploring new directions in subtitling, language tools, and ove
 
 ---
 
-## **Key Use Cases**
+## **Key Features**
 
-Mahina HUD is designed to support a variety of use cases, including:
+Mahina HUD is designed to support a variety of features, including:
 
 - **Real-Time Subtitling**:  
    Used for live conversations to visualize real-time communication for language learning and translation.  
