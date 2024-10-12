@@ -48,7 +48,7 @@ In the future, Mahina HUD plans to explore options for **offline capabilities** 
 
 **Key Features:**
 - **Onboard STT Models:** Run speech-to-text processing locally without cloud services.
-- **Offline Translation Models:** Provide translation capabilities in real-time, processed onboard.
+- **Offline Translation Models:** Providing translation capabilities in real-time, processed onboard.
 
 ---
 
