@@ -48,7 +48,7 @@ As APIs for visionOS become available, we also plan to explore:
 - **Environment & Visual Tools**:  
    Tools such as subject detection and environment augmentation within AR spaces.
 
-For a full list of supported features, visit the [Use Case Overview](https://github.com/phasatek/MahinaHUD/wiki/Core-Tools-Overview).
+For a full list of supported features, visit the [Core Tools Overview](https://github.com/phasatek/MahinaHUD/wiki/Core-Tools-Overview).
 
 ---
 
