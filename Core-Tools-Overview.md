@@ -1,4 +1,4 @@
-# **Mahina HUD: Core Tools Overview**
+# **Mahina HUD: Core Tools**
 
 Welcome to the **Core Tools Overview** for Mahina HUD, an intelligent augmented reality (iAR) application designed to enhance accessibility, language learning, and real-world interaction. Below are the primary tools available in Mahina HUD and the key features they support.
 
