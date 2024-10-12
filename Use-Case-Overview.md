@@ -41,7 +41,7 @@ Mahina HUD supports multi-layered subtitling, allowing users to view multiple se
 
 ---
 
-## **4. Offline Capabilities (Future)**
+## **4. Offline Capabilities _(Future)_**
 
 **Description:**  
 In the future, Mahina HUD plans to explore options for **offline capabilities** for STT and translation, allowing users to utilize key features without an internet connection.
