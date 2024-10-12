@@ -41,7 +41,7 @@ Mahina HUD is designed to support a variety of use cases, including:
 - **Language Tools**:  
    Features include POS tagging, transliteration, and detailed grammar feedback.
 
-As APIs for VisionOS become available, we also plan to explore:
+As APIs for visionOS become available, we also plan to explore:
 
 - **Environment & Visual Tools**:  
    Tools such as subject detection and environment augmentation within AR spaces.
