@@ -43,7 +43,7 @@ Mahina HUD is designed to support a variety of use cases, including:
 - **Environment & Visual Tools**:  
    Enabling subject detection and artifact augmentation within AR spaces.
 
-For a full list of supported features, visit the [Use Case Overview](https://github.com/tnugent01/MahinaHUD/wiki/_new#).
+For a full list of supported features, visit the [Use Case Overview](https://github.com/phasatek/MahinaHUD/wiki/Use-Case-Overview).
 
 ---
 
