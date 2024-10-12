@@ -9,7 +9,7 @@ Mahina HUD is an intelligent augmented reality (iAR) application designed for **
 Mahina HUD is built with the following key objectives in mind:
 
 - **Real-Time Accessibility**:  
-   Providing real-time transcription and translation to make spoken content accessible, regardless of language barriers or hearing ability.
+   Providing real-time transcription and translation to make spoken content accessible, regardless of language level or hearing ability.
 
 - **Language Learning & Enrichment**:  
    Offering tools to assist users in learning new languages through live subtitling, translation, and grammar analysis.
@@ -18,7 +18,7 @@ Mahina HUD is built with the following key objectives in mind:
 Leveraging the full potential of **visionOS**, with future plans to include support for **AOSP-compatible hardware (Android, Linux distributions, etc.)**, in order to push the boundaries of AR experiences.
 
 - **Offline Capabilities**:  
-   Exploring **onboard STT models** to ensure Mahina HUD remains functional even without an internet connection.
+   Exploring **onboard STT models** to ensure the fastest inference times for STT subtitling.
 
 ---
 
