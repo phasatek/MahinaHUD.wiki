@@ -71,7 +71,7 @@ Mahina HUD integrates AR capabilities to provide users with advanced visual tool
 ### **Handwriting Tools**
 
 **Description:**  
-Mahina HUD supports real-time handwriting recognition, enabling users to interact with text via handwriting in AR.
+Once relevant APIs are available, support for real-time handwriting recognition will be explored, which could enable users to interact with text via handwriting in AR.
 
 **Key Features:**
 - **Handwriting Detection:** Recognizing and processes handwritten text.
