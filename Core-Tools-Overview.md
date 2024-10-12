@@ -1,6 +1,6 @@
-# **Mahina HUD: Use Case Overview**
+# **Mahina HUD: Core Tools Overview**
 
-Welcome to the **Use Case Overview** for Mahina HUD, an intelligent augmented reality (iAR) application designed to enhance accessibility, language learning, and real-world interaction. Below are the primary use cases for Mahina HUD and the key features they support.
+Welcome to the **Core Tools Overview** for Mahina HUD, an intelligent augmented reality (iAR) application designed to enhance accessibility, language learning, and real-world interaction. Below are the primary tools available in Mahina HUD and the key features they support.
 
 ---
 
@@ -41,10 +41,10 @@ Mahina HUD supports multi-layered subtitling, allowing users to view multiple se
 
 ---
 
-## **4. Offline Capabilities _(Planned)_**
+## **4. Offline Capabilities** _(Planned)_
 
 **Description:**  
-In the future, Mahina HUD plans to explore options for **offline capabilities** for STT and translation, including edge models to explore allowing users to utilize key features on-device--relevant for both speed and user privacy.
+In the future, Mahina HUD plans to explore options for **offline capabilities** for STT and translation, including edge models to allow users to utilize key features on-device, relevant for both speed and user privacy.
 
 **Key Features:**
 - **Onboard STT Models:** Run speech-to-text processing locally without cloud services.
@@ -52,9 +52,9 @@ In the future, Mahina HUD plans to explore options for **offline capabilities** 
 
 ---
 
-## **Inactive Use Cases**
+## **Inactive Tools**
 
-The following use cases are currently inactive and are being evaluated for future implementation or enhancements.
+The following tools are currently inactive and are being evaluated for future implementation or enhancements.
 
 ### **Environment & Visual Tools**
 
@@ -74,10 +74,10 @@ Mahina HUD integrates AR capabilities to provide users with advanced visual tool
 Once relevant APIs are available, support for real-time handwriting recognition will be explored, which could enable users to interact with text via handwriting in AR.
 
 **Key Features:**
-- **Handwriting Detection:** Recognizing and processes handwritten text.
+- **Handwriting Detection:** Recognizing and processing handwritten text.
 - **AR Tracing:** Guiding users in learning how to write characters with real-time tracing overlays.
 - **Feedback on Writing Style:** Providing feedback on letter formation, stroke order, and accuracy.
 
 ---
 
-For more information on these use cases or how they are integrated into the application, feel free to explore other pages or get in touch with the development team.
+For more information on these tools or how they are integrated into the application, feel free to explore other pages or get in touch with the development team.
