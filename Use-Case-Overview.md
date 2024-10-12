@@ -1,6 +1,6 @@
 # **Mahina HUD: Use Case Overview**
 
-Welcome to the **Use Case Overview** for Mahina HUD, an augmented reality (AR) application designed to enhance accessibility, language learning, and real-world interaction. Below are the primary use cases for Mahina HUD and the key features they support.
+Welcome to the **Use Case Overview** for Mahina HUD, an intelligent augmented reality (iAR) application designed to enhance accessibility, language learning, and real-world interaction. Below are the primary use cases for Mahina HUD and the key features they support.
 
 ---
 
