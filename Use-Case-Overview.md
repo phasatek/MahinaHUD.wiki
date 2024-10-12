@@ -56,7 +56,7 @@ In the future, Mahina HUD plans to explore options for **offline capabilities** 
 
 The following use cases are currently inactive and are being evaluated for future implementation or enhancements.
 
-### **Environment & Visual Tools**
+* ### **Environment & Visual Tools**
 
 **Description:**  
 Mahina HUD integrates AR capabilities to provide users with advanced visual tools, enhancing their interaction with the environment.
@@ -68,7 +68,7 @@ Mahina HUD integrates AR capabilities to provide users with advanced visual tool
 
 ---
 
-### **Handwriting Tools**
+* ### **Handwriting Tools**
 
 **Description:**  
 Once relevant APIs are available, support for real-time handwriting recognition will be explored, which could enable users to interact with text via handwriting in AR.
