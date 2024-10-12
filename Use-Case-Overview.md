@@ -64,7 +64,7 @@ Mahina HUD integrates AR capabilities to provide users with advanced visual tool
 **Key Features:**
 - **Subject Detection:** Automatically detecting people or objects in the user’s field of view.
 - **Artifact Augmentation:** Rendering and highlighting of environmental elements, such as objects, signs, or hazards.
-- **Maps/Navigation Integration:** Providing navigation and signposting in AR, especially useful for pedestrians.
+- **Maps/Navigation Integration:** Providing navigation and signposting in AR.
 
 ---
 
