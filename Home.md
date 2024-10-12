@@ -39,9 +39,11 @@ Mahina HUD is designed to support a variety of use cases, including:
    
 - **Language Tools**:  
    Features include POS tagging, transliteration, and detailed grammar feedback.
-   
+
+As APIs for VisionOS become available, we also plan to explore:
+
 - **Environment & Visual Tools**:  
-   Enabling subject detection and artifact augmentation within AR spaces.
+   Tools such as subject detection and environment augmentation within AR spaces.
 
 For a full list of supported features, visit the [Use Case Overview](https://github.com/phasatek/MahinaHUD/wiki/Use-Case-Overview).
 
