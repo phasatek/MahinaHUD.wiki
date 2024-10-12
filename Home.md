@@ -55,7 +55,7 @@ For a full list of supported features, visit the [Core Tools Overview](https://g
 ## **Project Information**
 
 **Who**:  
-Mahina HUD is developed by **PhasaTek Labs**, based in Tokyo, Japan, and aims to bring cutting-edge language tools to the XR industry by visualizing spoken language. Currently utilizing third-party APIs and libraries.
+Mahina HUD is developed by **PhasaTek Labs**; Tokyo, Japan. This project aims to bring cutting-edge language tools to the XR industry by visualizing spoken language. Currently utilizing third-party APIs and libraries.
 
 **Testing Status**:  
 This project is being alpha tested internally with trusted partners. For more information, feel free to reach out to PhasaTek Labs development team at **info@phasatek.jp**.
