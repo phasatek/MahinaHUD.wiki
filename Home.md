@@ -58,5 +58,4 @@ For a full list of supported features, visit the [Use Case Overview](https://git
 Developed by **PhasaTek Labs**, Mahina HUD represents our vision of bringing cutting-edge AR tools to the industry. Currently utilizing third-party APIs and libraries.
 
 **Testing Status**:  
-This project is being alpha tested internally with trusted partners. For more information, feel free to reach out to PhasaTek Labs dev team
- at **info@phasatek.jp**.
+This project is being alpha tested internally with trusted partners. For more information, feel free to reach out to PhasaTek Labs development team at **info@phasatek.jp**.
