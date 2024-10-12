@@ -54,4 +54,4 @@ Developed by **PhasaTek Labs**, Mahina HUD represents our vision of bringing cut
 
 **Where**:  
 This project is being alpha tested internally with trusted partners. For more information, feel free to reach out to PhasaTek Labs dev team
- at **info@phasatek.jp**.
+ at info@phasatek.jp.
