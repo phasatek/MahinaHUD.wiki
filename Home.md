@@ -1,4 +1,4 @@
-# 🌕 **Mahina HUD Wiki**
+# 🌕 **Welcome to the Mahina HUD Wiki!**
 
 [日本語版はこちら](https://github.com/phasatek/MahinaHUD/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E2%80%90Home)
 
