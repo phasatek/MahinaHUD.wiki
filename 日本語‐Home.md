@@ -48,7 +48,7 @@ visionOS用のAPIが利用可能になり次第、以下の機能も検討して
 - **環境・ビジュアルツール**：  
    AR空間内での対象検出や環境拡張などのツールです。
 
-サポートされている機能の完全なリストについては、[Core Tools Overview](https://github.com/phasatek/MahinaHUD/wiki/%E3%82%B3%E3%82%A2%E3%83%84%E3%83%BC%E3%83%AB%E6%A6%82%E8%A6%81)をご覧ください。
+サポートされている機能の完全なリストについては、[コアツール概要](https://github.com/phasatek/MahinaHUD/wiki/%E3%82%B3%E3%82%A2%E3%83%84%E3%83%BC%E3%83%AB%E6%A6%82%E8%A6%81)をご覧ください。
 
 ---
 
