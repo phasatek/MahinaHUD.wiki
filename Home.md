@@ -1,0 +1,56 @@
+# 🌕 **Welcome to the Mahina HUD Wiki!**
+
+Mahina HUD is an intelligent augmented reality (iAR) application designed for **Apple Vision Pro** on **visionOS**, featuring integrated **real-time Speech-to-Text (STT)**, **translation**, and **language tools**. This application is tailored for accessibility, language learning, and enhanced interaction with real-world environments through dynamic AR features.
+
+---
+
+## **Objectives of Mahina HUD**
+
+Mahina HUD is built with the following key objectives in mind:
+
+- **Real-Time Accessibility**:  
+   Providing real-time transcription and translation to make spoken content accessible, regardless of language barriers or hearing ability.
+
+- **Language Learning & Enrichment**:  
+   Offering tools to assist users in learning new languages through live subtitling, translation, and grammar analysis.
+
+- **Innovative Use of Augmented Reality**:  
+Leveraging the full potential of **visionOS**, with future plans to include support for **AOSP-compatible hardware (Android, Linux distributions, etc.)**, in order to push the boundaries of AR experiences.
+
+- **Offline Capabilities**:  
+   Exploring **onboard STT models** to ensure Mahina HUD remains functional even without an internet connection.
+
+---
+
+## **October 2024 Status Update**
+
+October has been a busy month for the Mahina HUD project, with a focus on refining several key features and expanding the application's capabilities. We are continuously evaluating new technologies and approaches to further enhance the user experience.
+
+Our team is also exploring new directions in subtitling, language tools, and overall user interaction, with an emphasis on expanding support and providing more seamless real-time responses. Future developments are set to bring exciting updates to the platform, allowing us to push the boundaries of what’s possible in augmented reality.
+
+---
+
+## **Key Use Cases**
+
+Mahina HUD is designed to support a variety of use cases, including:
+
+- **Real-Time Subtitling**:  
+   Ideal for live conversations, presentations, and translating speech in real time.
+   
+- **Language Tools**:  
+   Features include POS tagging, transliteration, and detailed grammar feedback.
+   
+- **Environment & Visual Tools**:  
+   Enabling subject detection and artifact augmentation within AR spaces.
+
+For a full list of supported features, visit the [Use Case Overview](https://github.com/tnugent01/MahinaHUD/wiki/_new#).
+
+---
+
+## **Project Information**
+
+**Who**:  
+Developed by **PhasaTek Labs**, Mahina HUD represents our vision of bringing cutting-edge AR tools to the industry. Currently utilizing third-party APIs and libraries.
+
+**Where**:  
+This project is being alpha tested internally with trusted partners. For more information, feel free to reach out to PhasaTek Labs at **info@phasatek.jp**.
