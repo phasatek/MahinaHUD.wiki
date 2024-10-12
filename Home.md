@@ -37,9 +37,9 @@ Our team is also exploring new directions in subtitling, language tools, and ove
 Mahina HUD is designed to support a variety of use cases, including:
 
 - **Real-Time Subtitling**:  
-   Ideal for live conversations, presentations, and translating speech in real time. 
-> (Multilayer feature in development to expand subtitling options.)
-   
+   Used for live conversations, providing visual support for real-time communication, language learning, and translation.  
+   > (A multilayer subtitling feature is currently in development to expand available options.)
+
 - **Language Tools**:  
    Features include POS tagging, transliteration, and detailed grammar feedback.
 
