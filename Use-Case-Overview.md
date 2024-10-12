@@ -7,7 +7,7 @@ Welcome to the **Use Case Overview** for Mahina HUD, an augmented reality (AR) a
 ## **1. Real-Time Subtitling**
 
 **Description:**  
-Mahina HUD provides **real-time subtitling** of spoken content, visualizing conversations for users, regardless of hearing ability or language barriers.
+Mahina HUD provides **real-time subtitling** of spoken content, visualizing conversations for users, regardless of hearing ability or language skill level.
 
 **Key Features:**
 - **Speech-to-Text (STT):** Converts spoken language into live subtitles.
