@@ -37,7 +37,7 @@ Mahina HUD supports multi-layered subtitling, allowing users to view multiple se
 **Key Features:**
 - **Simultaneous Subtitles:** Display multiple language subtitles in real-time.
 - **Contextual Subtitles:** Provides extra context, such as definitions, explanations, synonyms or etymology.
-- **Linguistic modes:** Subtitle customization for IPA, pinyin, furigana, etc.)
+- **Linguistic modes:** Subtitle customization for IPA, pinyin, furigana, etc.
 
 ---
 
