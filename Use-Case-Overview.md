@@ -44,7 +44,7 @@ Mahina HUD supports multi-layered subtitling, allowing users to view multiple se
 ## **4. Offline Capabilities _(Planned)_**
 
 **Description:**  
-In the future, Mahina HUD plans to explore options for **offline capabilities** for STT and translation, allowing users to utilize key features without an internet connection.
+In the future, Mahina HUD plans to explore options for **offline capabilities** for STT and translation, including edge models to explore allowing users to utilize key features on-device--relevant for both speed and user privacy.
 
 **Key Features:**
 - **Onboard STT Models:** Run speech-to-text processing locally without cloud services.
