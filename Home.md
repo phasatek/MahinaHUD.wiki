@@ -2,7 +2,7 @@
 
 [日本語版はこちら](https://github.com/phasatek/MahinaHUD/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E2%80%90Home)
 
-Mahina HUD is an intelligent augmented reality (iAR) application designed for **Apple Vision Pro** on **visionOS**, featuring integrated **real-time Speech-to-Text (STT)**, **translation**, and **language tools**. This application is tailored for accessibility, language learning, and enhanced interaction with real-world environments through dynamic AR features.
+Mahina HUD is an intelligent augmented reality (AR) application designed for **Apple Vision Pro** on **visionOS**, featuring integrated **real-time Speech-to-Text (STT)**, **translation**, and **language tools**. This application is tailored for accessibility, language learning, and enhanced interaction with real-world environments through dynamic AR features.
 
 ---
 
