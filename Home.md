@@ -27,7 +27,7 @@ Leveraging the full potential of **visionOS** in the form of a heads-up display 
 
 We are steadily making progress with support for multiple languages. We now have IPA (International Phonetic Alphabet) support for over 30 languages. We are also busily working on unique linguistics tools such as custom Mandarin tonal display modes and Japanese pitch accent display modes. On a separate note, we have been working on a mode that allows for long text analysis of full documents, supporting the import of a wide array of file types (.doc, .pdf, .txt, .rtf, etc.). We are utilizing OCR and machine learning models to test the possibilities of document analysis within the integrated Mahina toolkit.
 
-Mahina-tk – a full-fledged linguistic toolkit webapp
+**Mahina-tk – a full-fledged linguistic toolkit webapp**
 
 Part of the development journey for the last few months has involved the idea of converting the embedded language tools in the native visionOS application we have been creating and putting them into a webapp. This approach allows us to organize the web tools in one place and makes the principal language tools of Mahina HUD available across multiple platforms. We expect to use this method to rapidly test experimental versions of Mahina in various forms of applications on macOS, Linux, Windows, iOS, and potentially browser extensions, etc.
 
