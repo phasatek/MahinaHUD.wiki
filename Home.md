@@ -29,7 +29,7 @@ We are steadily making progress with support for multiple languages. We now have
 
 **Mahina-tk – a full-fledged linguistic toolkit webapp**
 
-Part of the development journey for the last few months has involved the idea of converting the embedded language tools in the native visionOS application we have been creating and putting them into a webapp. This approach allows us to organize the web tools in one place and makes the principal language tools of Mahina HUD available across multiple platforms. We expect to use this method to rapidly test experimental versions of Mahina in various forms of applications on macOS, Linux, Windows, iOS, and potentially browser extensions, etc.
+Part of the development journey for the last few months has involved the idea of converting the embedded language tools in the native visionOS application we have been creating and putting them into a webapp. This approach allows us to organize the 'Mahina HUD' web tools in one place and makes the principal language tools of Mahina HUD available across multiple platforms. We expect to use this method to rapidly test experimental versions of Mahina in various forms of applications on macOS, Linux, Windows, iOS, and potentially browser extensions, etc.
 
 ## **October 2024 Status Update**
 
