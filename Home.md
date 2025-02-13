@@ -25,7 +25,7 @@ Leveraging the full potential of **visionOS** in the form of a heads-up display 
 ---
 ## **February 2025 Status Update**
 
-We are steadily making progress with support for multiple languages. We now have IPA (International Phonetic Alphabet) support for over 30 languages. We are also busily working on unique linguistics tools such as custom Mandarin tonal display modes and Japanese pitch accent display modes. On a separate note, we have been working on a mode that allows for long text analysis of full documents, supporting the import and use of Core Tools on of a wide array of file types (.doc, .pdf, .txt, .rtf, etc.). We are utilizing OCR and machine learning models to test the possibilities of document analysis within the integrated Mahina toolkit.
+We are steadily making progress with support for multiple languages. We now have IPA (International Phonetic Alphabet) support for over 30 languages. We are also busily working on unique linguistics tools such as custom Mandarin tonal display modes and Japanese pitch accent display modes. On a separate note, we have been working on a mode that allows for long text analysis of full documents, supporting the import and use of Core Tools on of a wide array of file types (.doc, .pdf, .txt, .rtf, etc.). Currently utilizing OCR, machine learning models to test the possibilities of document analysis within the integrated Mahina toolkit.
 
 **Mahina-tk – a full-fledged linguistic toolkit webapp**
 
@@ -35,7 +35,7 @@ Part of the development journey for the last few months has involved the idea of
 
 October has been a busy month for the Mahina HUD project, with a focus on refining several key features and expanding the application's capabilities. We are continuously evaluating new technologies and approaches to further enhance the user experience.
 
-Our team is also exploring new directions in subtitling, language tools, and overall user interaction, with an emphasis on expanding support and providing more seamless real-time responses. Future developments are set to bring exciting updates to the platform, allowing us to push the boundaries of what’s possible in augmented reality.
+Our team is also exploring new directions in subtitling, language tools, and overall user interaction, with an emphasis on expanding support and providing more seamless real-time responses. Future developments are set to bring exciting updates to the platform, allowing us to push the boundaries of what’s possible in AR language tech.
 
 ---
 
